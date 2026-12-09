@@ -22,11 +22,11 @@
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Hl2xQwniMI4I+C+TzD3aqtizU/Q=
+		U93z7aB/6eD+kSSHRoQbAc35bxw=
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Iha3Z5dQpqlmjhnh/s6Q2iQrFcY=
+		dkByl9pUQJ/tiN74g++vA9MxrsU=
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -34,19 +34,19 @@
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		8KMysGNXmqIi352RQWyoxiQilOE=
+		AQRZMMQXC+HLIp9Zr12WUknpIgM=
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wvN/rgX1UBTkhqQvMgEN/93D5AM=
+		aQzho0QVOkS1pf6YEwKwGXHWzzg=
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Hl2xQwniMI4I+C+TzD3aqtizU/Q=
+		U93z7aB/6eD+kSSHRoQbAc35bxw=
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		qrYplczudTsj/Jo8MskETiUN5xA=
+		Flnsp8aweiq2rWUJ8HMXI3hzaYs=
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Pb+GYJPcq4Q/Ne7RA6WnzsQi4gQ=
+		cgKogD97OYYaVwrVZIN3dHfYC68=
 		</data>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mPul9ha4/F1o+E8lgCdkph8K9yQ=
+		cNilv7oTnnfFwl3M9wuvh5V0f6A=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -191,14 +191,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V42lOg/m57KbNZfHU/VVSiaVbLYcyzqMoUOBzw98hJ4=
+			7vHjaTqPzNdfvvbrQBt6AQXZWZpNjGozEFOVaSeuMRk=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iwaPcfkg1KZdJqMxu8Mpq9Uzmv4sisQ/ctZEKQ5JNn8=
+			34RkLEZT6XYib8mbzDCf4hT+bgh5JaSZD9Yn86DFxmI=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -212,28 +212,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wGF1Xyv3qrigizq5MQIG8e0nlQLSvPXahWcJPJtqA2Y=
+			cXmJz70oCHh6UomkrwOnzoibRGhLS/RJWbP3vhMUXxM=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUI.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jqjJNorsmmCKtj6pnetznL4e4oxu3evMbgv/Jfet748=
+			pz/Ki0Jjl12wYw8rh9jf9XywqnmUAvQrPA3yqUnX4+0=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			V42lOg/m57KbNZfHU/VVSiaVbLYcyzqMoUOBzw98hJ4=
+			7vHjaTqPzNdfvvbrQBt6AQXZWZpNjGozEFOVaSeuMRk=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Gw7IS/oxrANN/TI6A1q/UBtYFWyd0U49TBX/tpyjac8=
+			tEYa9xqlznHM8bWQ6ycl/vrg26G5KUEJvk4EJRcBBEY=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -247,14 +247,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3YK/3fRbqMLUYqWBF0iXabTVvYZVtxVJFLrqaH+Mtgg=
+			QwENfdlyyNJOMqDHGI2wfRhgHj2BpNSSnOtIih7AN7c=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUI.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yuYNXtHd10Nph33MN8gE8mjJAf6K1fA1IPv9mu5efac=
+			TEfDBfP1l33M2OCqJWSucMnjM5syeoAE+w6kGxIICUE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

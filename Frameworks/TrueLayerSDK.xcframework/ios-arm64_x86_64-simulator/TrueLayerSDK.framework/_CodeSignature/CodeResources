@@ -14,11 +14,11 @@
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		oTaxqFh4ugwDI7ctaRqQPPoL/10=
+		0YZWK+1stW0Dr2qOvUUDuU5zvBU=
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		8fdh8FWrkotCg4t8HOZhcKH/0hU=
+		bm3EjFifBj7k7Q6apGw6MjdkHz0=
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		iz6m3x3+ZTiE8oL4NsQAbL1Xi0A=
+		62ZCRYct4ma4gLPSpq0LCiWLFno=
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		DhCadCe+f6F6Lt1fluBzq3TdvgM=
+		mFyEd17pEN2OBw11ubPQTBYhJ7E=
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		oTaxqFh4ugwDI7ctaRqQPPoL/10=
+		0YZWK+1stW0Dr2qOvUUDuU5zvBU=
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zfp8wmdh7U5Ys92hoAyuo8ruJ7Y=
+		XXxKp9Up57YGpHGJo2POhGlORvY=
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		U9pDbRHT/FPA1h5EdaiPnhMuVQo=
+		MUy90B8cI1DY8FXjUQlrS6RHCA4=
 		</data>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6TMrZNDxghiJx5ZdVQ1ntI3wJ3M=
+		jXIPhoRO2Fs9Nrn+fjWqyGqpF/I=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>configuration.json</key>
 		<data>
-		qfuv4994lgPCpnoExmNqSa8kQDQ=
+		cccfJ/FtEg/tdP1l1oK4D2EiCZg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -74,14 +74,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cOWIz5/Buo/NHC0Q/vUQqMc5QyKW8xcj3CTo1i1WwP8=
+			8YjcxWQFrsAcPT5il/pARvfObKKDV9S3tLvLbYME8dQ=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MDrL0Hb0Hy+5JWxsrAwUspz+OngItmL3WNNeDwYWskg=
+			VT7IT8foEQ+XrB3NF8qp61c6P26hYreyvv/jsIxmjNI=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -95,28 +95,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HBbhmdOH0HKLt3NYFy3QCTig0OOWJlyuMfmAr44zeuw=
+			5QOVzumhsx/+QruAb+f0TdgCq2WTp/YWf8nCsdcbi7A=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yE9q9ZbDBWktChAjLyC+XmgHnZSJ7CvfsHT5WDwwp6c=
+			NrUKrjjrsn8fJqV4Cj6PLdJfBSo05WWKgyFlsDS05GQ=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cOWIz5/Buo/NHC0Q/vUQqMc5QyKW8xcj3CTo1i1WwP8=
+			8YjcxWQFrsAcPT5il/pARvfObKKDV9S3tLvLbYME8dQ=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fGuF93byFUdnrAbr/9enS+kqK9MMGS27Af0RPSP2IRk=
+			qP+LAB+rIb425bFLG1DCZwhK8T+jEgZET21jzfYgRQA=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -130,14 +130,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BTK2ocmRTNUlX7dobwMihLK3wLvhU2LOzz5f/N1W5ko=
+			UQYbCDbP6tG+G3RYNMfeyhf9pmkE67Rj/sUR4WR78ck=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SO3DlyKRptmBfsIssu7bcibbQK5wBonO0gmhs57zAi8=
+			rTE+4cxdbGMeoAHiaMA08j4zEWmiH7KPQXb6+nd1j7o=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -151,7 +151,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			H0276cTlx/dE0A6LUYWYnB9naM3tn3iTxh2dju6HDfM=
+			xSV/fqPgo1G2Xn0Bps9GqBoFEfugNU0hwso+IC6Kg+k=
 			</data>
 		</dict>
 	</dict>
