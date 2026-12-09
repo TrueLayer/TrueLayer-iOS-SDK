@@ -1,6 +1,13 @@
 # Changelog
 All notable changes to this project will be documented in this file. To know better on how to write and maintain a changelog, refer to [this link](https://keepachangelog.com/en/1.0.0/).
 
+## [4.1.11] - General improvements and bug fixes
+
+### Fixed
+- An error screen shown when a payment failed right after consent, instead of the payment result.
+- An error screen shown when returning from the bank while the payment was still being authorised.
+- General stability and bug fixes.
+
 ## [4.1.10] - General improvements and bug fixes
 
 ### Fixed

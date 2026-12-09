@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/TrueLayerUtils.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		3in4dYGccEg+HRgNivdOkxFJY3o=
+		90u/HeiVis9crIg4W2hPbAvqYEc=
 		</data>
 		<key>Modules/TrueLayerUtils.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/TrueLayerUtils.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Gvgjljju0njDXktIpAA+TlphOdU=
+		w+nSswABZjyPur/IE76s2HdRQXA=
 		</data>
 		<key>Modules/TrueLayerUtils.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		3in4dYGccEg+HRgNivdOkxFJY3o=
+		90u/HeiVis9crIg4W2hPbAvqYEc=
 		</data>
 		<key>Modules/TrueLayerUtils.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/TrueLayerUtils.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		pbVA1Jf3YrWPBybywfUrHqxfvD4=
+		J9a1+qAQ3AdwRo1ZKTSRvGTRqQs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4rZDC2Y/tevTgcR56DyAXfhMAKpE1krKWSWkGPrEsmk=
+			gZspW+CEhR4E5Yobs6Li8d4PvunCpVPlkduQZT8F3AY=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUtils.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KJrOIU2feDugbn5qiRWloxsUnLFYYiQLND9kgC6BI5Y=
+			Xi1vqUQLy/PMosbQUOHg4qlvJFLucCpp15LAiqxk9RA=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUtils.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4rZDC2Y/tevTgcR56DyAXfhMAKpE1krKWSWkGPrEsmk=
+			gZspW+CEhR4E5Yobs6Li8d4PvunCpVPlkduQZT8F3AY=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerUtils.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lp3WUtVRnQA5C5a3MurFiHYFagRg5LEGu3BE8DB+DZA=
+			C35vGhUAy+B1Gbph9lOmXnA7gRSZ3mog5Bp+l+ydK3Y=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/TrueLayerAPI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		7g4BQQeuBmgoPN/rDWm5S4qm4Lw=
+		Asx3j7UEdVLrvN4Cz6PHCbaGLx0=
 		</data>
 		<key>Modules/TrueLayerAPI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/TrueLayerAPI.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		aM9/0A3+DBvs0pM4fSkaABA0+40=
+		CDM32X7816juJ/hCqN94nK0G28g=
 		</data>
 		<key>Modules/TrueLayerAPI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		7g4BQQeuBmgoPN/rDWm5S4qm4Lw=
+		Asx3j7UEdVLrvN4Cz6PHCbaGLx0=
 		</data>
 		<key>Modules/TrueLayerAPI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/TrueLayerAPI.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ZuZXxYNGSu56VJV5dezdDn4P8wQ=
+		bWK3d7AKiU9Uw1OeKlMivj7c+hU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			K1MX/YgQydeoI1qXxD8BdAKLlEgVStTn2n3D5hIWnNA=
+			LEpuN6MoRTllZb3mVbstPZeyaDuNdDTbbqyWBOLb0cM=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerAPI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lvXwcaE22pJiHdx97MJudrR4dVgCDj6johVuUlJuWY0=
+			fncvzxJ4PAjghNWfscROoThjDrX8XTVOxg1b8kJI0Bo=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerAPI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K1MX/YgQydeoI1qXxD8BdAKLlEgVStTn2n3D5hIWnNA=
+			LEpuN6MoRTllZb3mVbstPZeyaDuNdDTbbqyWBOLb0cM=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerAPI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+0+rXjl7BUeriXCUCBgozKkD3lRB8ltFMpS4irEegNU=
+			ao/FwIKAbfTJzVL1AQdysfOM4OjLSO9vZCD0yQssv1Q=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

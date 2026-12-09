@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		2opU2k/Wp++CuBMDfZADxfXkqCk=
+		tj8uvhoHBxIcVqlmo+x36tU+XHQ=
 		</data>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		kYvDa1S3hoJeyey10COZPM1fmcE=
+		IYomTwbzvQouCgSiWGbhYVREyAI=
 		</data>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		2opU2k/Wp++CuBMDfZADxfXkqCk=
+		tj8uvhoHBxIcVqlmo+x36tU+XHQ=
 		</data>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		syItn5xowtTLrj3suJci1UCO4so=
+		zHVsPQobMRcLjucKEQy8ReQVY5o=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9WzmK7d68rtMabAntJb9rew1B7C3UTqKeFm3H2lNo/Y=
+			BrMnZU0g4HVy2KDmUiLQJonldF66WqGJFc64kvBHqpM=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Nmhym+nF5JA3PbbxX1eUWPE3qfruJp3GMMoRufwp+7o=
+			kZpUe8oroTi4Oe16/t5ebh7XLHybOD9Iz+mKqOeetKk=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9WzmK7d68rtMabAntJb9rew1B7C3UTqKeFm3H2lNo/Y=
+			BrMnZU0g4HVy2KDmUiLQJonldF66WqGJFc64kvBHqpM=
 			</data>
 		</dict>
 		<key>Modules/TrueLayerArchitecture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NKIl3TDk1fvKcHRbVqOs/JntWdmGS6MDX+ajVZOZ+OY=
+			1hPduWq+iEql+/Twzcjp1b64Pi2W0IeOmbmJ0iMes2w=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
