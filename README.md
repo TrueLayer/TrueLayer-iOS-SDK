@@ -38,11 +38,15 @@ To install the SDK using Swift Package Manager:
 
 ### CocoaPods
 
- To install the SDK via Cocoapods, specify `TrueLayerPaymentsSDK` in your Podfile:
+We recommend Swift Package Manager. CocoaPods Trunk no longer accepts new versions, so versions after 4.1.10 are not published there.
+
+To install the SDK via CocoaPods, point your Podfile at a tag of this repository:
 
 ```
-pod 'TrueLayerPaymentsSDK'
+pod 'TrueLayerPaymentsSDK', :git => 'https://github.com/TrueLayer/TrueLayer-iOS-SDK.git', :tag => '4.1.11'
 ```
+
+To update, change the tag to the new version. `pod outdated` doesn't report new versions for pods installed this way, so check the [releases](https://github.com/TrueLayer/TrueLayer-iOS-SDK/releases).
 
 ## Setup
 
